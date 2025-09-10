@@ -1,0 +1,6 @@
+pyaudio
+mpv
+assemblyai[extras]
+openai
+elevenlabs==1.0.0
+python-dotenv
